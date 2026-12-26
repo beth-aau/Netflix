@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import SlideShow from "../SlideShow/SlideShow";
-import style from "./display.module.css";
+import style from ".//Display.module.css";
 import { movieInstance } from "../../utility/movieInstance";
 import requests from "../../utility/requestURL";
 const DisplayRow = () => {
